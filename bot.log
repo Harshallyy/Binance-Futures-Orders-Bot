@@ -1,0 +1,8 @@
+2025-12-30 22:22:53,759 - INFO - Placing MARKET order | BTCUSDT | BUY | qty=0.01
+2025-12-30 22:22:54,313 - INFO - Order placed successfully | orderId=11269652236
+2025-12-30 22:25:45,976 - INFO - Placing LIMIT order | BTCUSDT | BUY | qty=0.01 | price=60000.0
+2025-12-30 22:25:46,386 - INFO - Limit order placed | orderId=11269697641
+2025-12-30 22:34:09,684 - INFO - Market order request | BTCUSDT | BUY | 0.01
+2025-12-30 22:34:10,153 - INFO - Market order success | orderId=11269835493
+2025-12-30 22:34:16,142 - INFO - Limit order request | BTCUSDT | BUY | qty=0.01 | price=60000.0
+2025-12-30 22:34:16,895 - INFO - Limit order success | orderId=11269837384

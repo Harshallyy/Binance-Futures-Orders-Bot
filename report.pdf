@@ -1,0 +1,25 @@
+Title:
+Binance Futures Order Bot
+
+Introduction:
+This assignment focuses on building a backend-focused trading bot using the Binance Futures API. The purpose was to understand how orders are placed programmatically and how trading APIs work.
+
+What Was Implemented:
+
+Market order execution through command line
+
+Limit order execution with user-defined price
+
+Input validation to avoid invalid orders
+
+Logging of order activity and errors
+
+How the Bot Works:
+The user runs commands from the terminal with required parameters such as symbol, side, quantity, and price (for limit orders).
+The bot sends these details to the Binance Futures Testnet API and processes the response.
+
+Testing Environment:
+All testing was done on Binance Futures Testnet to avoid real financial risk.
+
+Conclusion:
+The project successfully meets the mandatory requirements of the assignment and demonstrates practical understanding of API-based order execution and backend logic.
